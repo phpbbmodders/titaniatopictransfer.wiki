@@ -71,4 +71,4 @@ Claude tested this setup on phpBB 4.0.0-a3-dev boards built with [seed-forum](ht
 
 ## Upstream
 
-Once Titania's `4.0.x` branch runs on phpBB 4.0 without these steps, this page will say so and the fork branch will no longer be needed.
+The Console clash and these fixes are reported in [phpbb/customisation-db#466](https://github.com/phpbb/customisation-db/issues/466). Once Titania's `4.0.x` branch runs on phpBB 4.0 without these steps, this page will say so and the fork branch will no longer be needed.
